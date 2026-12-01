@@ -39,25 +39,25 @@ This course takes approximately 5 hours to complete, depending on your proficien
 **Course outline**
 
 Getting started with the STM32MP157 Discovery Kit (Hands-on)
--Overview of STM32MP1 microprocessors and related development ecosystem
--STM32MPUs embedded software
--Simple application development (hands-on)
--Boot chain and security overview
--Boot chain customization (hands-on)
--STM32CubeMX – lab kernel pin muxing '(hands-on)
--CortexA7 and CortexM4 realtime co-processing
--Lab Linux-M4 firmware intercommunication (hands-on)
--Hardware design made easy
+- Overview of STM32MP1 microprocessors and related development ecosystem
+- STM32MPUs embedded software
+- Simple application development (hands-on)
+- Boot chain and security overview
+- Boot chain customization (hands-on)
+- [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html) – lab kernel pin muxing '(hands-on)
+- CortexA7 and CortexM4 realtime co-processing
+- Lab Linux-M4 firmware intercommunication (hands-on)
+- Hardware design made easy
 
 
 
 ## Prerequisites
 
-\* STM32MP157F-Discovery board
-\* microUSB and USB-typeC cable
-\* SDcard
-\* An Ubuntu Linux machine can be a native Ubuntu PC, or virtual with WLS2 (or VMWare) on a Windows PC.
-To configure your machine a set of scripts is available. It will help to install the Starter Package, the SDK Package, the Developer Package,STMP32CubeProgrammer, STM32CubeMx and setup the build environment of the embedded software.
+- [STM32MP157F-Discovery](https://www.st.com/en/evaluation-tools/stm32mp157f-dk2.html) board
+- microUSB and USB-typeC cable
+- SDcard
+- An Ubuntu Linux machine can be a native Ubuntu PC, or virtual with WLS2 (or VMWare) on a Windows PC.
+To configure your machine a set of scripts is available. It will help to install the Starter Package, the SDK Package, the Developer Package,[STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html), [STM32CubeMx](https://www.st.com/en/embedded-software/stm32cubemx.html) and setup the build environment of the embedded software.
 See Ubuntu installation scripts [STM32MPUs-LinuxMachine-Setup](https://github.com/stm32-hotspot/STM32MPUs-LinuxMachine-Setup)
 
 
